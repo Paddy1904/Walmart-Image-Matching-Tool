@@ -1,0 +1,2 @@
+2026-06-15 22:21:27,567 - INFO - Starting Visual Image Comparison Process
+2026-06-15 22:21:27,568 - ERROR - FATAL ERROR: [Errno 2] No such file or directory: 'data\\input\\walmart.xlsx'

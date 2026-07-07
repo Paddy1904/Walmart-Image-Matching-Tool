@@ -1,0 +1,4 @@
+2026-06-15 21:58:52,526 - INFO - Starting Image Comparison Process
+2026-06-15 21:58:52,969 - INFO - Joined data contains 97 matching SKUs.
+2026-06-15 21:58:53,034 - INFO - Success! Result saved to: data\output\Walmart_MS_Reconciliation.xlsx
+2026-06-15 21:58:53,034 - INFO - Log file available at: logs\processing_20260615_215852.log

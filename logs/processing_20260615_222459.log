@@ -1,0 +1,5 @@
+2026-06-15 22:24:59,752 - INFO - Starting Visual Image Comparison Process
+2026-06-15 22:24:59,752 - INFO - Loading Walmart data from: data/input/Walmart_Image.xlsx
+2026-06-15 22:25:00,095 - INFO - Loading MS data from: data/input/MS.xlsx
+2026-06-15 22:25:00,197 - INFO - Processing 125 SKUs for visual matching...
+2026-06-15 22:26:09,269 - INFO - Success! Visual comparison saved to: data\output\Visual_Comparison_Result.xlsx

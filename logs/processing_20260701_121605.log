@@ -1,0 +1,42 @@
+2026-07-01 12:16:05,558 - INFO - Starting Visual Image Comparison Process
+2026-07-01 12:16:05,559 - INFO - Loading Walmart data from: data/input/Walmart_Image.xlsx
+2026-07-01 12:16:06,686 - INFO - Loading MS data from: data/input/MS.xlsx
+2026-07-01 12:16:06,951 - INFO - Processing 217 SKUs for visual matching...
+2026-07-01 12:16:06,959 - INFO - Detected 153 unique image URLs. Pre-fetching hashes...
+2026-07-01 12:16:11,766 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:11,811 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:11,814 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:11,832 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:11,957 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:12,110 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:12,115 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:12,296 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:12,439 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:12,774 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:22,402 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:22,460 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:22,464 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:22,521 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:22,667 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:22,674 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:22,675 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:23,633 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:23,813 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:24,128 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-07-01 12:16:29,609 - WARNING - Connection pool is full, discarding connection: res.cloudinary.com. Connection pool size: 10
+2026-07-01 12:16:29,653 - WARNING - Connection pool is full, discarding connection: res.cloudinary.com. Connection pool size: 10
+2026-07-01 12:16:29,866 - WARNING - Connection pool is full, discarding connection: res.cloudinary.com. Connection pool size: 10
+2026-07-01 12:16:30,323 - WARNING - Connection pool is full, discarding connection: res.cloudinary.com. Connection pool size: 10
+2026-07-01 12:16:30,648 - WARNING - Connection pool is full, discarding connection: res.cloudinary.com. Connection pool size: 10
+2026-07-01 12:16:31,440 - WARNING - Connection pool is full, discarding connection: res.cloudinary.com. Connection pool size: 10
+2026-07-01 12:16:50,415 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:16:50,462 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:16:51,634 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:16:52,784 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:16:57,372 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:17:01,255 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:17:01,628 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:17:03,046 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:17:03,311 - WARNING - Connection pool is full, discarding connection: www.mrcool.com. Connection pool size: 10
+2026-07-01 12:17:03,316 - INFO - All hashes retrieved. Evaluating similarity...
+2026-07-01 12:17:04,031 - INFO - Success! Visual comparison saved to: data\output\Visual_Comparison_Result.xlsx

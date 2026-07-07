@@ -1,0 +1,5 @@
+2026-06-18 11:34:16,706 - INFO - Starting Visual Image Comparison Process
+2026-06-18 11:34:16,707 - INFO - Loading Walmart data from: data/input/Walmart_Image.xlsx
+2026-06-18 11:34:20,825 - INFO - Loading MS data from: data/input/MS.xlsx
+2026-06-18 11:34:22,118 - INFO - Processing 803 SKUs for visual matching...
+2026-06-18 11:54:23,415 - ERROR - FATAL ERROR: [Errno 13] Permission denied: 'data\\output\\Visual_Comparison_Result.xlsx'

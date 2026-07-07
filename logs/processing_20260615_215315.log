@@ -1,0 +1,4 @@
+2026-06-15 21:53:15,278 - INFO - Starting Image Comparison Process
+2026-06-15 21:53:15,658 - INFO - Joined data contains 3 matching SKUs.
+2026-06-15 21:53:15,689 - INFO - Success! Result saved to: data\output\Image_Comparison_Result.xlsx
+2026-06-15 21:53:15,689 - INFO - Log file available at: logs\processing_20260615_215315.log

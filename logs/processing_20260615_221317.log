@@ -1,0 +1,3 @@
+2026-06-15 22:13:17,249 - INFO - Starting Visual Image Comparison Process
+2026-06-15 22:13:17,710 - INFO - Processing 125 SKUs for visual matching...
+2026-06-15 22:14:23,240 - INFO - Success! Visual comparison saved to: data\output\Final_Visual_Report.xlsx

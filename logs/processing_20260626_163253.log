@@ -1,0 +1,37 @@
+2026-06-26 16:32:53,283 - INFO - Starting Visual Image Comparison Process
+2026-06-26 16:32:53,286 - INFO - Loading Walmart data from: data/input/Walmart_Image.xlsx
+2026-06-26 16:32:54,881 - INFO - Loading MS data from: data/input/MS.xlsx
+2026-06-26 16:32:55,149 - INFO - Processing 42 SKUs for visual matching...
+2026-06-26 16:32:55,155 - INFO - Detected 84 unique image URLs. Pre-fetching hashes...
+2026-06-26 16:33:01,175 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,175 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,286 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,342 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,344 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,374 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,477 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,488 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,533 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:01,545 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:12,810 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:12,995 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:12,999 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:13,099 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:13,200 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:13,333 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:13,600 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:13,694 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:13,706 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:13,873 - WARNING - Connection pool is full, discarding connection: i5.walmartimages.com. Connection pool size: 10
+2026-06-26 16:33:21,066 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:21,079 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:21,120 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:21,123 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:21,239 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:21,281 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:21,303 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:21,767 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:21,841 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:22,259 - WARNING - Connection pool is full, discarding connection: image.virventures.com. Connection pool size: 10
+2026-06-26 16:33:22,579 - INFO - All hashes retrieved. Evaluating similarity...
+2026-06-26 16:33:22,935 - INFO - Success! Visual comparison saved to: data\output\Visual_Comparison_Result.xlsx
